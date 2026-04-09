@@ -1,0 +1,22 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; background: #fff0f5; }
+header { background: #ff69b4; color: white; padding: 1rem; position: sticky; top: 0; }
+nav { max-width: 1000px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 1.5rem; font-weight: bold; }
+.menu { list-style: none; display: flex; gap: 20px; }
+.menu a { color: white; text-decoration: none; }
+.menu a.active { color: #fff0f5; }
+.cart span { background: white; color: #ff69b4; padding: 2px 8px; border-radius: 10px; font-size: 0.8rem; }
+main { max-width: 1000px; margin: 0 auto; padding: 1rem; }
+.hero { background: linear-gradient(135deg, #ff69b4, #ff1493); color: white; padding: 3rem; border-radius: 20px; text-align: center; margin-bottom: 2rem; }
+.hero h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+.btn { display: inline-block; background: white; color: #ff69b4; padding: 0.8rem 2rem; text-decoration: none; border-radius: 20px; font-weight: bold; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.card { background: white; padding: 1.5rem; border-radius: 15px; text-align: center; box-shadow: 0 3px 10px rgba(255,105,180,0.2); }
+.img { font-size: 4rem; }
+.price { color: #ff69b4; font-weight: bold; margin: 0.5rem 0; }
+button { background: #ff69b4; color: white; border: none; padding: 0.5rem 1.5rem; border-radius: 15px; cursor: pointer; }
+.features { display: flex; justify-content: center; gap: 30px; margin: 2rem 0; }
+.features div { text-align: center; }
+.features span { font-size: 2rem; }
+footer { background: #ff69b4; color: white; text-align: center; padding: 1rem; }
